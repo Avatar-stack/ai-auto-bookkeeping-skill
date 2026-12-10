@@ -1,0 +1,24 @@
+{
+  "name": "AI 自动记账",
+  "tagline": "敲两下手机背面，账就记完了",
+  "version": "0.1.0",
+  "price": {
+    "amount": 59.8,
+    "currency": "CNY",
+    "period": "year",
+    "note": "税前毛额；平台分成比例未公布，见 PRICING.md"
+  },
+  "category": "效率/记账",
+  "audience": "25-35 岁记账放弃症患者（装过记账 App 又弃坑的上班族）",
+  "triggers": ["记一笔", "记账", "刚才买了", "付了", "支付截图"],
+  "skill_file": "SKILL.md",
+  "setup_guide": "setup-ios.md",
+  "pricing_truth": "PRICING.md",
+  "seeding_kit": "PRODUCT.md",
+  "platforms": ["red-skill", "dsh", "claude-projects", "chatgpt-gpts"],
+  "milestones": {
+    "first_note_exposure_target": 5000,
+    "sales_milestone_7d": 30,
+    "on_miss": "换场景重测"
+  }
+}
